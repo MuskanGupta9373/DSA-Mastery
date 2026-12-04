@@ -14,7 +14,7 @@ day by day.
 - ✅ 🔃 Sorting
 - ✅ Arrays & Strings
 - 🔃 Sorting & Searching
-- 🔍 Binary Search
+- ✅ Binary Search
 - 🔗 Linked Lists
 - 📚 Stacks & Queues
 - 🌳 Trees & BST
